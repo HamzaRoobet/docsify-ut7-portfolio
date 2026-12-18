@@ -5,21 +5,6 @@
 > [!NOTE]
 > Actividad individual. Todo se hizo dentro de máquinas virtuales de Oracle VirtualBox 7.2 (`SI-UT2-Linux` y `SI-UT2-Windows`), nunca sobre el disco del equipo anfitrión.
 
-## Estado de la actividad
-
-| Tarea | Estado |
-|---|---|
-| 1.1 Instalar GNU/Linux (Lubuntu 24.04) | Hecha |
-| 1.2 Actualizar el sistema | Hecha |
-| 1.3 Caso práctico EndeavourOS | Hecha (explicación) |
-| 2.1 Instalar Windows (11 Pro) | Instalación realizada y documentada hasta la configuración inicial |
-| 2.2 Recurso de red (FTP del profesor) | No realizada en mi equipo personal (respuesta teórica incluida) |
-| 3 Controladores | Explicación escrita; sin capturas (no realizable en mi equipo personal) |
-| 4 Instalación de apps en GNU/Linux | Hecha (parcial, ver notas) |
-| 5 winget en Windows | No realizada en mi equipo personal (comandos recogidos) |
-
----
-
 ## Tarea 1. Instalar GNU/Linux y actualizar
 
 ### 1.1 Crear e instalar `SI-UT2-Linux`
