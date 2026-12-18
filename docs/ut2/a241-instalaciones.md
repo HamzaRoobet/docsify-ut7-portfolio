@@ -2,9 +2,6 @@
 
 **Alumno:** Hamza Lagtiy Benabd · **Módulo:** Sistemas Informáticos (SIS) · **Unidad:** UT2
 
-> [!NOTE]
-> Actividad individual. Todo se hizo dentro de máquinas virtuales de Oracle VirtualBox 7.2 (`SI-UT2-Linux` y `SI-UT2-Windows`), nunca sobre el disco del equipo anfitrión.
-
 ## Tarea 1. Instalar GNU/Linux y actualizar
 
 ### 1.1 Crear e instalar `SI-UT2-Linux`
@@ -31,9 +28,6 @@ VBoxManage createmedium disk --filename "$HOME\VirtualBox VMs\SI-UT2-Linux\SI-UT
 ```
 
 ![Configuración de la máquina virtual SI-UT2-Linux](img/a241-L00-config-vm-linux.png)
-
-> [!NOTE]
-> Con el controlador gráfico por defecto (VMSVGA) Lubuntu se quedaba colgado al arrancar, con errores de `vmwgfx`. Cambiarlo a VBoxSVGA lo solucionó.
 
 **Instalación.** Se usó la ISO de Lubuntu 24.04 LTS. Pasos seguidos en el instalador:
 
@@ -106,18 +100,11 @@ sudo pacman -Syu
 - `-y` descarga la lista actualizada de paquetes.
 - `-u` actualiza todos los paquetes instalados.
 
-> [!WARNING]
-> En Arch no se debe hacer `pacman -Sy` solo (actualizar la lista sin actualizar los paquetes), porque puede dejar el sistema en un estado inconsistente. Siempre `-Syu` junto.
-
----
-
 ## Tarea 2. Instalar Windows
 
 ### 2.1 Instalación de Windows 11 Pro en `SI-UT2-Windows`
 
 La máquina se creó con disco dinámico de 75 GB, 2500 MB de RAM, 128 MB de vídeo, audio deshabilitado y MAC nueva. La ISO de Tiny10 no llegó a arrancar en esta máquina virtual (pantalla negra en modo BIOS y fallo de arranque en modo EFI), así que se usó la opción que admite la actividad: **Windows 11 Pro**, con la ISO oficial de Microsoft (`Windows11_Client_x64_es-es_26300_9457.iso`, SHA-256 `98287037…4F9A`, que coincide con el publicado por Microsoft para español 64 bits).
-
-> **Nota:** Windows 11 exige 4 GB de RAM para su instalador. Para instalar se subió la RAM a 4096 MB y debe volver a 2500 MB al terminar, como pide la actividad.
 
 | Paso | Captura |
 |---|---|
@@ -130,16 +117,13 @@ La máquina se creó con disco dinámico de 75 GB, 2500 MB de RAM, 128 MB de ví
 | Instalación en curso | ![Progreso](img/a241-W07-progreso.png) |
 | Configuración inicial (OOBE) | ![OOBE](img/a241-W08-oobe.png) |
 
-> [!WARNING]
-> **No se pudo completar en mi equipo personal.** La instalación terminó y llegó a la configuración inicial de Windows, pero la máquina virtual dejó de aceptar entrada de teclado en la pantalla de inicio de sesión (ni escribiendo desde el teclado ni desde VirtualBox), por lo que no se pudo crear el usuario ni llegar al escritorio. Por eso no hay capturas del escritorio de Windows ni de las Tareas 3 y 5 ejecutadas en Windows.
+No se pudo completar en mi equipo personal. La instalación terminó y llegó a la configuración inicial de Windows, pero la máquina virtual dejó de aceptar entrada de teclado en la pantalla de inicio de sesión (ni escribiendo desde el teclado ni desde VirtualBox), por lo que no se pudo crear el usuario ni llegar al escritorio. Por eso no hay capturas del escritorio de Windows ni de las Tareas 3 y 5 ejecutadas en Windows.
 
 ### 2.2 Recurso de red (FTP del profesor)
 
 No se pudo realizar en mi equipo personal: el servidor FTP del profesor no es accesible desde mi red, por lo que no se pudo añadir el recurso en el equipo anfitrión ni comprobarlo desde la máquina virtual.
 
 **Respuesta teórica:** sí se puede añadir también desde dentro de la máquina virtual, siempre que el sistema invitado tenga conexión de red hasta el servidor FTP. Con la red en modo NAT (la usada aquí) la máquina virtual sale a Internet a través del anfitrión y puede conectar a servidores accesibles desde él; en modo puente tendría su propia IP en la red local. La diferencia es que el recurso añadido en el anfitrión no aparece automáticamente en el invitado: hay que añadirlo en cada sistema.
-
----
 
 ## Tarea 3. Controladores
 
@@ -160,10 +144,7 @@ Escenario: tras una actualización automática de Windows falla la conexión a I
 3. Instalarlo y reiniciar.
 4. Comprobar en el *Administrador de dispositivos* que el adaptador no tiene advertencias y que hay conexión a Internet.
 
-> [!WARNING]
-> No se pudo ejecutar en mi equipo personal: el procedimiento se explica, pero no hay capturas porque la máquina virtual de Windows no llegó al escritorio. Además, una máquina virtual muestra hardware virtual y no la placa real.
-
----
+No se pudo ejecutar en mi equipo personal: el procedimiento se explica, pero no hay capturas porque la máquina virtual de Windows no llegó al escritorio. Además, una máquina virtual muestra hardware virtual y no la placa real.
 
 ## Tarea 4. Instalación de aplicaciones en GNU/Linux por línea de comandos
 
@@ -206,15 +187,9 @@ flatpak list --app
 
 ![Comprobación de las aplicaciones instaladas](img/a241-L21-verificacion-apps.png)
 
-> [!NOTE]
-> No se instalaron Weather Monitor, Visual Studio Code ni Spotify. El enunciado permite elegir ("y/o"), así que se hicieron Kazam, FileZilla y OBS.
-
----
-
 ## Tarea 5. Línea de comandos en Windows: winget
 
-> [!WARNING]
-> **No se pudo realizar en mi equipo personal**, porque `winget` solo existe en Windows y la máquina virtual no llegó al escritorio. Se recogen los comandos del enunciado, que no se han ejecutado:
+No se pudo realizar en mi equipo personal, porque `winget` solo existe en Windows y la máquina virtual no llegó al escritorio. Se recogen los comandos del enunciado, que no se han ejecutado:
 
 ```powershell
 # Nivel básico
